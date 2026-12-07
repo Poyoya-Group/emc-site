@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>EMC - RESSOURCES</title>
+</head>
+<body>
+    <div class="titre">
+        <h1>RESSOURCES</h1>
+        <h4>Vandanjon Nathan - Landes Gabin - Laille Mathéo</h4>
+        <button class="button" id="add_ressource" disabled>➕ Créer</button>
+    </div>
+
+    <dialog id="popup_add_ressource" style="align-items: center;" class="popup_add_ressource">
+        <span class="box-pins"><img src="pins/valider.png" class="pins"></span><h2>Ajouter une ressourve.</h2>
+        <h4>Titre</h4>
+        <input type="text" name="Titre" size="50">
+        <h4>Description</h4>
+        <input type="text" max="1000" min="10" size="auto" name="description" class="description">
+        <h4>Lien</h4>
+        <input type="url" size="100">
+        <h4>Type de ressource :</h4>
+        <span class="box-pins" id="valider_create"><img src="pins/valider.png" class="pins"><h6>Valider</h6></span>
+    </dialog>
+
+<script>
+  const popup = document.getElementById("popup_add_ressource");
+  document.getElementById("add_ressource").addEventListener("click", () => popup.showModal());
+  document.getElementById("fermer").addEventListener("click", () => popup.close());
+  document.getElementById("valider_create").addEventListener("click", () => popup.close());
+</script>
+
+    <h2 class="cat">Laïcité</h2>
+    <main class="box-grid">
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 1.1">1</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>Loi du 9 décembre 1905</h2>
+            <p>Loi du 9 décembre 1905 concernant la séparation des Eglises et de l'Etat.</p>
+            <a class="button" href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000508749" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 1.2">2</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>LA LAÏCITÉ : Textes officiels</h2>
+            <p></p>
+            <a class="button" href="https://eduscol.education.gouv.fr/sites/default/files/document/la-laicite-textes-officiels-82038.pdf" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+    </main>
+        <h2 class="cat">Liberté de la presse</h2>
+    <main class="box-grid">
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 2.1">1</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>WIKIPEDIA</h2>
+            <p>Page Wikipédia sur la liberté de la presse.</p>
+            <a class="button" href="https://fr.wikipedia.org/wiki/Liberté_de_la_presse" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 2.2">2</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>Cartooning For Peace</h2>
+            <p>Site officiel de Cartooning For Peace.</p>
+            <a class="button" href="https://www.cartooningforpeace.org" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 2.3">3</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>Loi de la Liberté de la Presse</h2>
+            <p>Loi du 29 juillet 1881 sur la liberté de la presse.</p>
+            <a class="button" href="https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006070722" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 2.4">4</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>Amnesty International</h2>
+            <p>Article Officiel d'Amnesty International sur la la question : "Qu’est-ce que la liberté de la presse ?".</p>
+            <a class="button" href="https://www.amnesty.fr/reperes/journee-mondiale-de-la-presse/" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 2.5">5</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>Les menaces de la liberté de la presse.</h2>
+            <p>Voici un article officiel sur le site de l'UNESCO portant sur le sujet des mnaces envers la liberté de la presse.</p>
+            <a class="button" href="https://www.unesco.org/fr/threats-freedom-press-violence-disinformation-censorship" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 2.6">6</span>
+            <span class="box-pins"><img src="pins/video.png" class="pins"></span>
+            <h2>Lumni : Vidéo</h2>
+            <p>Voici une vidéo présente sur le site de Lumni répondant à la question : "C'est quoi la liberté de la presse ?".</p>
+            <a class="button" href="https://www.lumni.fr/video/cest-quoi-la-liberte-de-la-presse" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 2.7">7</span>
+            <span class="box-pins"><img src="pins/video.png" class="pins"></span>
+            <h2>La liberté de la presse au plus bas.</h2>
+            <p>Voici une vidéo Youtube provenant de la chaine de Reporters Sans Frontières.</p>
+            <a class="button" href="https://www.youtube.com/watch?v=e2EBL8DY5gU&pp=ygUVbGliZXJ0w6kgZGUgbGEgcHJlc3Nl" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+    </main>
+        <h2 class="cat">Droit en environnement développement durable transition écologique responsabilité.</h2>
+    <main class="box-grid">
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 3.1">1</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>Développement Durable</h2>
+            <p>Article du site vie-publique.fr sur la question "Quels sont les principes consacrés par la Charte de l'environnement de 2004 ?"</p>
+            <a class="button" href="https://www.vie-publique.fr/fiches/19567-quels-sont-les-principes-consacres-par-la-charte-de-lenvironnement" target="_blank" rel="noopener noreferrer">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 3.2">2</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>Charte de l'environnement</h2>
+            <p>Article de legifrance.gouv.fr sur la Loi constitutionnelle du 1er Mars 2005.</p>
+            <a class="button" href="https://www.legifrance.gouv.fr/contenu/menu/droit-national-en-vigueur/constitution/charte-de-l-environnement">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 3.3">3</span>
+            <span class="box-pins"><img src="pins/article.png" class="pins"></span>
+            <h2>Devoir de vigilance en France</h2>
+            <p>Article de novethic.fr sur le Devoir de vigilance en France.</p>
+            <a class="button" href="https://www.novethic.fr/lexique/detail/devoir-de-vigilance.html">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 3.4">4</span>
+            <span class="box-pins"><img src="pins/video.png" class="pins"></span>
+            <h2>Comprendre le développement durable.</h2>
+            <p>Vidéo Youtube de la chaine Bic Group Officiel. Titre : Deux minutes pour comprendre le développement durable</p>
+            <a class="button" href="https://www.youtube.com/watch?v=VAPfpaTwp_A">Accéder</a>
+        </article>
+        <article class="box">
+            <span class="box-number" aria-label="Ressource numéro 3.4">4</span>
+            <span class="box-pins"><img src="pins/video.png" class="pins"></span>
+            <h2>Comprendre le développement durable.</h2>
+            <p>Vidéo Youtube de la chaine <strong>InstitutEDS</strong> Titre : <strong>Le concept juridique de « matérialité » au service de la lutte contre le changement climatique.</strong></p>
+            <a class="button" href="https://www.youtube.com/watch?v=ZpI3o9cfQ-s">Accéder</a>
+        </article>
+    </main>
+    <footer class="footer">
+        <h6>Créé par Nathan - Pas d'IA</h6>
+    </footer>
+</body>
+</html>
